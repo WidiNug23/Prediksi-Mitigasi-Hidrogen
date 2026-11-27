@@ -1,4 +1,3 @@
-
 name: Build Prediksi Mitigasi Hidrogen APK
 
 on:
@@ -6,6 +5,9 @@ on:
   push:
     branches:
       - main
+
+permissions:
+  contents: read
 
 jobs:
   build:
@@ -35,5 +37,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Prediksi-Mitigasi-Hidrogen-APK
+          name: PrediksiMitigasiHidrogen-APK
           path: app/build/outputs/apk/debug/app-debug.apk
